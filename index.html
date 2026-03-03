@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hemasundar Reddy | Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:#e2e8f0;
+line-height:1.6;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:#020617;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+nav h2{
+color:#60a5fa;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-weight:500;
+}
+
+nav a:hover{
+color:#60a5fa;
+}
+
+/* HERO SECTION */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:40px;
+padding:80px 10%;
+background:linear-gradient(135deg,#2563eb,#7c3aed);
+animation:fadeIn 1.5s ease;
+}
+
+.hero img{
+width:170px;
+height:170px;
+border-radius:50%;
+border:5px solid white;
+object-fit:cover;
+}
+
+.hero h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:18px;
+opacity:0.9;
+}
+
+.hero button{
+margin-top:15px;
+padding:10px 20px;
+border:none;
+background:white;
+color:#2563eb;
+font-weight:bold;
+border-radius:6px;
+cursor:pointer;
+}
+
+.hero button:hover{
+background:#e2e8f0;
+}
+
+/* SECTIONS */
+
+section{
+max-width:1000px;
+margin:auto;
+padding:70px 20px;
+}
+
+h2{
+color:#60a5fa;
+margin-bottom:25px;
+}
+
+/* SKILLS */
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.skill{
+background:#1e293b;
+padding:15px;
+border-radius:10px;
+}
+
+.bar{
+height:8px;
+background:#334155;
+border-radius:10px;
+margin-top:8px;
+}
+
+.bar span{
+display:block;
+height:100%;
+background:#60a5fa;
+border-radius:10px;
+animation:load 2s forwards;
+}
+
+/* PROJECTS */
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.project{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.project:hover{
+transform:translateY(-6px);
+background:#273449;
+}
+
+.project h3{
+margin-bottom:10px;
+color:#93c5fd;
+}
+
+.project a{
+color:#60a5fa;
+text-decoration:none;
+}
+
+/* CONTACT */
+
+.contact p{
+margin:8px 0;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+margin-top:40px;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+@keyframes load{
+from{width:0;}
+}
+
+/* SKILL WIDTHS */
+
+.python span{width:90%;}
+.sql span{width:80%;}
+.html span{width:75%;}
+.css span{width:70%;}
+.dsa span{width:65%;}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<h2>Portfolio</h2>
+<div>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<section class="hero">
+
+<img src="profile.jpg">
+
+<div>
+<h1>Hemasundar Reddy</h1>
+<p>Python Developer | Data Analytics Enthusiast | AI Learner</p>
+
+<a href="resume.pdf" target="_blank">
+<button>View Resume</button>
+</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p>
+I am an aspiring data professional passionate about Python,
+data analytics and artificial intelligence. I enjoy solving
+logical problems and building projects that demonstrate
+analytical thinking and technical skills.
+</p>
+
+</section>
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div class="skill python">
+Python
+<div class="bar"><span></span></div>
+</div>
+
+<div class="skill sql">
+SQL
+<div class="bar"><span></span></div>
+</div>
+
+<div class="skill Machine Learning">
+Machine Learning
+<div class="bar"><span></span></div>
+</div>
+
+<div class="skill dsa">
+DSA Basics
+<div class="bar"><span></span></div>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+
+<h3>Cat Emotion Analysis with Image and Audio</h3>
+
+<p>
+Built a Full-stacked and Real world usuage ML modle that predicts the cat emotion using the image and audio.
+</p>
+
+<a href="https://github.com/hemasundarreddy230"</a>
+
+</div>
+
+<div class="project">
+
+<h3>Data Analysis Project</h3>
+
+<p>
+Analyzed a dataset using Python and visualized insights using charts.
+</p>
+
+<a href="https://github.com/hemasundarreddy230"</a>
+
+</div>
+
+<div class="project">
+
+<h3>GenAI Exploration</h3>
+<p>
+Experimented with engineering to understand how AI generates responses.
+</p>
+<a href="https://github.com/hemasundarreddy230"</a>
+</div>
+</section>
+<section id="github">
+<h2>GitHub</h2>
+<p>
+You can explore all my coding projects and contributions on my GitHub profile.
+</p>
+
+<a href="https://github.com/hemasundarreddy230" target="_blank">
+<button>Visit My GitHub Profile</button>
+</a>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2>Contact</h2>
+
+<p>Email: hemasundarreddy230@email.com</p>
+<p>GitHub: github.com/yourusername</p>
+<p>LinkedIn: linkedin.com/in/yourprofile</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Hemasundar Reddy | Portfolio</p>
+
+</footer>
+
+</body>
+</html>
